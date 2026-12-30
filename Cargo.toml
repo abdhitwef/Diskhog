@@ -1,0 +1,8 @@
+[package]
+name = "diskhog"
+version = "0.1.0"
+edition = "2021"
+description = "Shows which folders and files are eating your disk space"
+license = "MIT"
+
+[dependencies]
